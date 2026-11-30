@@ -26,7 +26,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/hrA5aUJcYnbEOhLJj">
+  <a href="https://share.google/PvbyXZkSMkjfkSea1">
     <img src="https://img.shields.io/badge/📖%20OPEN%20THE%20GUIDE-312E81?style=for-the-badge&logo=google&labelColor=1C1917&color=FBBF24" alt="Open the Guide" />
   </a>
 </div>
@@ -192,7 +192,7 @@ Tailscale.
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/hrA5aUJcYnbEOhLJj">
+  <a href="https://share.google/PvbyXZkSMkjfkSea1">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20GUIDE-312E81?style=for-the-badge&logo=google&labelColor=1C1917&color=FBBF24" alt="Start the Guide" />
   </a>
 </div>
@@ -313,7 +313,7 @@ Yes — Compose.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/hrA5aUJcYnbEOhLJj">
+  <a href="https://share.google/PvbyXZkSMkjfkSea1">
     <img src="https://img.shields.io/badge/⬇️%20OPEN%20THE%20GUIDE-312E81?style=for-the-badge&logo=google&labelColor=1C1917&color=FBBF24" alt="Open the Guide" />
   </a>
 </div>
